@@ -1,0 +1,177 @@
+{
+  "categories": [
+    {
+      "name": "Salads & Sushi",
+      "items": [
+        { "name": "Greek Beetroot Hummus Salad", "price": "249.00", "category": "Salad" },
+        { "name": "Crispy Asparagus Nigiri", "price": "199.00", "category": "Sushi Nigiri" },
+        { "name": "Tamago Chilli Nigiri", "price": "199.00", "category": "Sushi Nigiri" },
+        { "name": "Tuna Jiang Suan Nigiri", "price": "249.00", "category": "Sushi Nigiri" },
+        { "name": "Salmon Spicy Nigiri", "price": "249.00", "category": "Sushi Nigiri" }
+      ]
+    },
+    {
+      "name": "Maki Rolls",
+      "items": [
+        { "name": "Crunchy Enoki Maki Roll", "price": "249.00" },
+        { "name": "Cucumber Avocado Maki Roll", "price": "249.00" },
+        { "name": "Philadelphia Cheese Maki Roll", "price": "299.00" },
+        { "name": "Crunchy Tuna Maki Roll", "price": "299.00" },
+        { "name": "California Salmon Maki Roll", "price": "299.00" },
+        { "name": "Rainbow Maki Roll", "price": "349.00" }
+      ]
+    },
+    {
+      "name": "Dumplings",
+      "items": [
+        { "name": "Fresh Spinach & Garlic Dumpling", "price": "249.00" },
+        { "name": "Truffle Edamame Dumpling", "price": "249.00" },
+        { "name": "Chicken Sui Maio", "price": "249.00" },
+        { "name": "Chicken Gyoza", "price": "249.00" },
+        { "name": "Prawn Hargowo", "price": "299.00" },
+        { "name": "Banana Wrap Steamed Fish", "price": "299.00" },
+        { "name": "Prawn Butternut Squash Dumpling", "price": "299.00" }
+      ]
+    },
+    {
+      "name": "Bao & Korean",
+      "items": [
+        { "name": "Enoki Truffle Mushroom Bao", "price": "249.00" },
+        { "name": "BBQ Paneer Bao", "price": "249.00" },
+        { "name": "Korean Fried Chicken", "price": "269.00" },
+        { "name": "BBQ Chicken Bao", "price": "269.00" }
+      ]
+    },
+    {
+      "name": "Soups",
+      "items": [
+        { "name": "Hot & Sour Soup", "price": "199.00" },
+        { "name": "Manchow Soup", "price": "199.00" },
+        { "name": "Mulligatawny Soup", "price": "219.00" },
+        { "name": "Drumstick Leaf Dal Soup", "price": "219.00" },
+        { "name": "Tom Yum Prawn Soup", "price": "239.00" },
+        { "name": "Cream of Broccoli Soup", "price": "199.00" }
+      ]
+    },
+    {
+      "name": "Main Course",
+      "items": [
+        { "name": "Divine Stir Fry Vegetable", "price": "249.00" },
+        { "name": "Mapo Tofu", "price": "299.00" },
+        { "name": "Sun Dried Chilli Cashew Nut Vegetable", "price": "249.00" },
+        { "name": "Shredded Chicken in Chilli Oil", "price": "299.00" },
+        { "name": "Black Bean Sauce (with choice of protein)", "price": "449.00" },
+        { "name": "Szechuan Sauce (with choice of protein)", "price": "449.00" },
+        { "name": "Shanghai Steamed Fish", "price": "449.00" },
+        { "name": "Thai Yellow Curry with Jasmine Rice", "price": "399.00" },
+        { "name": "Thai Green Curry with Jasmine Rice", "price": "399.00" }
+      ]
+    },
+    {
+      "name": "South Indian & Biryani",
+      "items": [
+        { "name": "Avarekalu Saaru", "price": "299.00" },
+        { "name": "Zafrani Biryani", "price": "449.00" },
+        { "name": "Tawa Paratha", "price": "149.00" },
+        { "name": "Neer Dosa", "price": "149.00" },
+        { "name": "Ghee Rice", "price": "199.00" },
+        { "name": "Curd Rice", "price": "199.00" },
+        { "name": "Mysore Rajamudi Rice", "price": "199.00" },
+        { "name": "Village Desi Chicken Curry", "price": "349.00" },
+        { "name": "Mangalore Seer Fish Curry", "price": "349.00" }
+      ]
+    },
+    {
+      "name": "Wood Fired Pizza",
+      "items": [
+        { "name": "Italian Margarita Pizza", "price": "349.00" },
+        { "name": "Mysore Green House Pizza", "price": "399.00" },
+        { "name": "Quattro Stagioni Pizza", "price": "449.00" },
+        { "name": "Sriracha Paneer Pizza", "price": "449.00" },
+        { "name": "Jhangari Chicken Pizza", "price": "499.00" },
+        { "name": "Chicken Pepperoni Pizza", "price": "499.00" }
+      ]
+    },
+    {
+      "name": "Pasta",
+      "items": [
+        { "name": "Alfredo Penne Pasta", "price": "449.00" },
+        { "name": "Arrabbiata Penne Pasta", "price": "449.00" },
+        { "name": "Pink Penne Pasta", "price": "249.00" },
+        { "name": "Pesto Penne Pasta", "price": "449.00" },
+        { "name": "Spaghetti Aglio E Olio", "price": "449.00" }
+      ]
+    },
+    {
+      "name": "Rice & Noodles",
+      "items": [
+        { "name": "Classic Chinese Fried Rice", "price": "349.00" },
+        { "name": "1980 Style Chilli Garlic Fried Rice", "price": "349.00" },
+        { "name": "Hakka Noodles", "price": "349.00" },
+        { "name": "1980 Style Chilli Garlic Noodles", "price": "349.00" },
+        { "name": "Garlic Coriander Sticky Rice", "price": "299.00" }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "items": [
+        { "name": "Bollywood Cottage Cheese Burger", "price": "349.00" },
+        { "name": "Thai Red Curry Chicken Burger", "price": "419.00" },
+        { "name": "Nashville Fried Fish Burger", "price": "449.00" }
+      ]
+    },
+    {
+      "name": "Coffee & Tea",
+      "items": [
+        { "name": "Cappuccino", "price": "119.00" },
+        { "name": "Mocha", "price": "129.00" },
+        { "name": "Latte", "price": "119.00" },
+        { "name": "Americano", "price": "99.00" },
+        { "name": "Espresso", "price": "99.00" },
+        { "name": "Cold Brew", "price": "129.00" },
+        { "name": "Iced Americano", "price": "119.00" },
+        { "name": "Iced Mocha Coffee", "price": "139.00" },
+        { "name": "Green Tea", "price": "99.00" },
+        { "name": "Masala Chai", "price": "59.00" }
+      ]
+    },
+    {
+      "name": "Mocktails & Beverages",
+      "items": [
+        { "name": "Spicy Cinderella", "price": "149.00" },
+        { "name": "Orange Mojito", "price": "149.00" },
+        { "name": "Guava Mary", "price": "149.00" },
+        { "name": "Melon & Basil Mojito", "price": "159.00" },
+        { "name": "Red One", "price": "149.00" },
+        { "name": "Banana Shake", "price": "129.00" },
+        { "name": "Watermelon Juice", "price": "99.00" },
+        { "name": "Pineapple Juice", "price": "99.00" },
+        { "name": "Orange Juice", "price": "99.00" },
+        { "name": "Soda", "price": "99.00" },
+        { "name": "Sprite", "price": "99.00" },
+        { "name": "Coke", "price": "99.00" }
+      ]
+    },
+    {
+      "name": "Desserts & Bakery",
+      "items": [
+        { "name": "Peanut Butter Blondie", "price": "749.00" },
+        { "name": "Orange Almond Cake", "price": "249.00" },
+        { "name": "Chocolate Caramel Tart", "price": "249.00" },
+        { "name": "Moist Hazelnut Nutella Cake", "price": "899.00" },
+        { "name": "Red Velvet Cake", "price": "749.00" },
+        { "name": "Moelleux Au Chocolate", "price": "249.00" },
+        { "name": "Exotic Mascarpone Tart", "price": "249.00" },
+        { "name": "Layer Chocolate Truffle Cake", "price": "799.00" },
+        { "name": "Pistachio Rose Financier", "price": "249.00" },
+        { "name": "Chocolate Passionfruit Brownie", "price": "249.00" },
+        { "name": "Cheesecake", "price": "249.00" },
+        { "name": "English Carrot Cake Cream Cheese Frosting", "price": "749.00" },
+        { "name": "Matcha Mascarpone Cake", "price": "899.00" },
+        { "name": "Croissant", "price": "99.00" },
+        { "name": "Honey Cinnamon Roll", "price": "129.00" },
+        { "name": "Paneer Tikka Puff", "price": "99.00" }
+      ]
+    }
+  ]
+}

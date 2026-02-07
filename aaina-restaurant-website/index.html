@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aaina Restaurant - Experience the finest blend of Pan-Asian, Italian, and South Indian cuisine in Mysuru. 4.7 Rating • 764 Reviews">
+    <title>Aaina Restaurant | Premium Dining in Mysuru</title>
+
+    <!-- Google Fonts - EXACT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================
+           EXACT CSS - NO CHANGES FROM ORIGINAL
+           ========================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* EXACT Colors from original */
+            --color-stone-50: #FAFAF9;
+            --color-stone-100: #F5F5F4;
+            --color-stone-200: #E7E5E4;
+            --color-stone-300: #D6D3D1;
+            --color-stone-500: #78716C;
+            --color-stone-600: #57534E;
+            --color-stone-700: #44403C;
+            --color-stone-900: #1C1917;
+            --color-amber-700: #B45309;
+            --color-amber-800: #92400E;
+            --color-amber-500: #F59E0B;
+            --color-amber-100: #FEF3C7;
+            --color-green-600: #16A34A;
+            --color-green-700: #15803D;
+            --color-red-600: #DC2626;
+            --color-white: #FFFFFF;
+
+            /* EXACT Font families */
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+            /* EXACT Font sizes */
+            --text-xs: 0.75rem;
+            --text-sm: 0.875rem;
+            --text-base: 1rem;
+            --text-lg: 1.125rem;
+            --text-xl: 1.25rem;
+            --text-2xl: 1.5rem;
+            --text-3xl: 1.875rem;
+            --text-4xl: 2.25rem;
+            --text-5xl: 3rem;
+            --text-6xl: 3.75rem;
+            --text-7xl: 4.5rem;
+
+            /* EXACT Spacing */
+            --space-1: 0.25rem;
+            --space-2: 0.5rem;
+            --space-3: 0.75rem;
+            --space-4: 1rem;
+            --space-6: 1.5rem;
+            --space-8: 2rem;
+            --space-12: 3rem;
+            --space-16: 4rem;
+            --space-24: 6rem;
+            --space-32: 8rem;
+
+            /* EXACT Border radius */
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --radius-2xl: 1.5rem;
+            --radius-3xl: 2rem;
+            --radius-full: 9999px;
+
+            /* EXACT Shadows */
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+            /* EXACT Z-index */
+            --z-navbar: 50;
+            --z-cart: 60;
+            --z-modal: 70;
+            --z-toast: 80;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-body);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: var(--color-stone-50);
+            color: var(--color-stone-900);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: var(--text-5xl);
+        }
+
+        h2 {
+            font-size: var(--text-4xl);
+        }
+
+        h3 {
+            font-size: var(--text-2xl);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        button {
+            font-family: var(--font-body);
+            cursor: pointer;
+            border: none;
+            background: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Container - EXACT */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 var(--space-6);
+        }
+
+        .section {
+            padding: var(--space-24) 0;
+        }
+
+        /* Loading Screen - EXACT */
+        .loading-screen {
+            position: fixed;
+            inset: 0;
+            background-color: var(--color-white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            animation: fadeOut 0.5s 1s forwards;
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                pointer-events: none;
+            }
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--color-stone-200);
+            border-top-color: var(--color-amber-700);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Animations - EXACT */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from { transform: translateX(100%); }
+            to { transform: translateX(0); }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Navbar - EXACT */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: var(--z-navbar);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .navbar.scrolled {
+            background-color: var(--color-white);
+            box-shadow: var(--shadow-md);
+        }
+
+        .navbar-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo-container {
+            padding: 6px;
+            border-radius: var(--radius-lg);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(28, 25, 23, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .navbar.scrolled .logo-container {
+            background: var(--color-stone-100);
+        }
+
+        .logo-container img {
+            height: 40px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .navbar-links {
+            display: flex;
+            align-items: center;
+            gap: var(--space-8);
+        }
+
+        .navbar-links button,
+        .navbar-links a {
+            background: none;
+            border: none;
+            font-size: var(--text-base);
+            font-weight: 500;
+            color: var(--color-white);
+            cursor: pointer;
+            transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 0;
+        }
+
+        .navbar.scrolled .navbar-links button,
+        .navbar.scrolled .navbar-links a {
+            color: var(--color-stone-900);
+        }
+
+        .navbar-links button:hover {
+            color: var(--color-amber-700);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--color-white);
+            cursor: pointer;
+        }
+
+        .navbar.scrolled .mobile-menu-btn {
+            color: var(--color-stone-900);
+        }
+
+        /* Mobile Menu - EXACT */
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: var(--space-4);
+            background: var(--color-white);
+            padding: var(--space-6);
+            border-top: 1px solid var(--color-stone-200);
+        }
+
+        .mobile-menu.open {
+            display: flex;
+        }
+
+        .mobile-menu button,
+        .mobile-menu a {
+            width: 100%;
+            text-align: left;
+            padding: var(--space-3) var(--space-4);
+            background: none;
+            border: none;
+            font-size: var(--text-base);
+            color: var(--color-stone-900);
+            cursor: pointer;
+            border-radius: var(--radius-md);
+            transition: background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-menu button:hover,
+        .mobile-menu a:hover {
+            background-color: var(--color-stone-100);
+        }
+
+        /* Buttons - EXACT */
+        .btn-primary {
+            background-color: var(--color-amber-700);
+            color: var(--color-white);
+            padding: var(--space-4) var(--space-8);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: var(--text-lg);
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-amber-800);
+            transform: scale(1.05);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.95);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--color-white);
+            color: var(--color-white);
+            padding: var(--space-4) var(--space-8);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: var(--text-lg);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-white);
+            color: var(--color-stone-900);
+        }
+
+        .btn-secondary {
+            background-color: var(--color-stone-200);
+            color: var(--color-stone-900);
+            padding: var(--space-3) var(--space-6);
+            border-radius: var(--radius-full);
+            font-weight: 500;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-stone-300);
+        }
+
+        /* Hero Section - EXACT */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 80px;
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            z-index: 0;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(28, 25, 23, 0.9), rgba(28, 25, 23, 0.7), rgba(28, 25, 23, 0.5));
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            padding: var(--space-12) 0;
+            max-width: 1000px;
+            color: var(--color-white);
+        }
+
+        .hero-rating {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+            margin-bottom: var(--space-4);
+            font-size: var(--text-base);
+            animation: fadeIn 0.6s 0.2s backwards;
+        }
+
+        .star {
+            font-size: var(--text-xl);
+        }
+
+        .rating-text {
+            color: var(--color-amber-500);
+            font-weight: 600;
+        }
+
+        .reviews {
+            color: var(--color-stone-300);
+        }
+
+        .logo-frame {
+            display: inline-block;
+            padding: var(--space-4);
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: var(--radius-3xl);
+            border: 1px solid rgba(180, 83, 9, 0.3);
+            margin-bottom: var(--space-6);
+            box-shadow: 0 8px 30px rgba(180, 83, 9, 0.2);
+            animation: fadeInUp 0.8s 0.3s backwards;
+        }
+
+        .hero-logo {
+            height: 96px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .hero-tagline {
+            font-size: var(--text-lg);
+            color: var(--color-stone-200);
+            line-height: 1.6;
+            margin-bottom: var(--space-8);
+            max-width: 600px;
+            animation: fadeInUp 0.8s 0.4s backwards;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-4);
+            margin-bottom: var(--space-12);
+            animation: fadeInUp 0.8s 0.5s backwards;
+        }
+
+        .hero-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-6);
+            max-width: 800px;
+            animation: fadeIn 0.8s 0.6s backwards;
+        }
+
+        .info-item {
+            display: flex;
+            gap: var(--space-3);
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            font-size: var(--text-xl);
+            color: var(--color-amber-500);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .info-title {
+            font-weight: 600;
+            font-size: var(--text-base);
+            margin-bottom: var(--space-1);
+        }
+
+        .info-subtitle {
+            font-size: var(--text-sm);
+            color: var(--color-stone-300);
+        }
+
+        .hero-gradient {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 128px;
+            background: linear-gradient(to top, var(--color-stone-50), transparent);
+            z-index: 5;
+        }
+
+        /* About Section - EXACT */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-16);
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: var(--radius-3xl);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .section-title {
+            font-size: var(--text-5xl);
+            margin-bottom: var(--space-6);
+            line-height: 1.2;
+            color: var(--color-stone-900);
+        }
+
+        .section-subtitle {
+            font-size: var(--text-lg);
+            color: var(--color-stone-600);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-description {
+            font-size: var(--text-lg);
+            line-height: 1.8;
+            color: var(--color-stone-600);
+            margin-bottom: var(--space-6);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-6);
+            margin-top: var(--space-12);
+        }
+
+        .feature-item {
+            animation: fadeInUp 0.6s ease-out;
+            animation-fill-mode: both;
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: var(--space-3);
+        }
+
+        .feature-title {
+            font-size: var(--text-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-2);
+        }
+
+        .feature-description {
+            font-size: var(--text-sm);
+            color: var(--color-stone-600);
+            margin: 0;
+        }
+
+        /* Gallery Section - EXACT */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-8);
+        }
+
+        .gallery-item {
+            cursor: pointer;
+        }
+
+        .gallery-image-wrapper {
+            position: relative;
+            border-radius: var(--radius-3xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            height: 500px;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover .gallery-image-wrapper {
+            transform: translateY(-4px);
+        }
+
+        .gallery-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gallery-item:hover .gallery-image-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(28, 25, 23, 0.8), rgba(28, 25, 23, 0.2), transparent);
+        }
+
+        .gallery-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: var(--space-8);
+            color: var(--color-white);
+        }
+
+        .gallery-item-title {
+            font-size: var(--text-3xl);
+            margin-bottom: var(--space-2);
+        }
+
+        .gallery-item-description {
+            font-size: var(--text-base);
+            color: var(--color-stone-200);
+            margin: 0;
+        }
+
+        /* Menu Section - EXACT */
+        .menu-tabs-wrapper {
+            margin-bottom: var(--space-8);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .menu-tabs-wrapper::-webkit-scrollbar {
+            height: 4px;
+        }
+
+        .menu-tabs-wrapper::-webkit-scrollbar-thumb {
+            background: var(--color-stone-300);
+            border-radius: var(--radius-full);
+        }
+
+        .menu-tabs {
+            display: inline-flex;
+            flex-nowrap: nowrap;
+            min-width: 100%;
+            justify-content: center;
+            gap: var(--space-2);
+            background-color: var(--color-white);
+            padding: var(--space-2);
+            border-radius: var(--radius-full);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--color-stone-200);
+        }
+
+        .menu-tab {
+            border-radius: var(--radius-full);
+            padding: var(--space-3) var(--space-6);
+            font-size: var(--text-sm);
+            font-weight: 500;
+            white-space: nowrap;
+            background: none;
+            border: none;
+            color: var(--color-stone-600);
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .menu-tab:hover {
+            background-color: var(--color-stone-100);
+        }
+
+        .menu-tab.active {
+            background-color: var(--color-amber-700);
+            color: var(--color-white);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: var(--space-6);
+            margin-bottom: var(--space-12);
+        }
+
+        .menu-card {
+            background-color: var(--color-white);
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--color-stone-200);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+            padding: var(--space-6);
+            animation: fadeInUp 0.4s ease-out;
+            animation-fill-mode: both;
+        }
+
+        .menu-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .menu-card-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: var(--space-4);
+        }
+
+        .menu-item-info {
+            flex: 1;
+        }
+
+        .menu-item-name {
+            font-family: var(--font-heading);
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: var(--space-2);
+            color: var(--color-stone-900);
+            transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .menu-card:hover .menu-item-name {
+            color: var(--color-amber-700);
+        }
+
+        .menu-item-category {
+            font-size: var(--text-sm);
+            color: var(--color-stone-500);
+            margin-bottom: var(--space-3);
+        }
+
+        .menu-card-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--space-4);
+        }
+
+        .menu-item-price {
+            font-size: var(--text-2xl);
+            font-weight: 700;
+            color: var(--color-amber-700);
+            margin: 0;
+        }
+
+        .add-to-cart-btn {
+            background-color: var(--color-amber-700);
+            color: var(--color-white);
+            border: none;
+            padding: var(--space-2) var(--space-4);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: var(--space-1);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: var(--text-sm);
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: var(--color-amber-800);
+            transform: scale(1.05);
+        }
+
+        .add-to-cart-btn:active {
+            transform: scale(0.95);
+        }
+
+        .add-to-cart-btn.added {
+            background-color: var(--color-green-600);
+        }
+
+        /* Location Section - EXACT */
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-16);
+            margin-top: var(--space-12);
+            align-items: center;
+        }
+
+        .location-item {
+            display: flex;
+            gap: var(--space-3);
+            margin-bottom: var(--space-8);
+            align-items: flex-start;
+        }
+
+        .location-item h3 {
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: var(--space-2);
+        }
+
+        .location-item p {
+            color: var(--color-stone-600);
+            line-height: 1.6;
+        }
+
+        .location-item a {
+            color: var(--color-amber-700);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .location-item a:hover {
+            text-decoration: underline;
+        }
+
+        .location-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: var(--radius-3xl);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-options {
+            padding: var(--space-8);
+            background-color: var(--color-white);
+            border-radius: var(--radius-2xl);
+            border: 1px solid var(--color-stone-200);
+            margin-top: var(--space-12);
+        }
+
+        .service-options h3 {
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: var(--space-4);
+        }
+
+        .service-options-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--space-4);
+        }
+
+        .service-option-item {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+        }
+
+        .service-option-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--color-amber-700);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .service-option-text {
+            color: var(--color-stone-600);
+            font-size: var(--text-sm);
+        }
+
+        /* Footer - EXACT */
+        .footer {
+            background-color: var(--color-stone-900);
+            color: var(--color-white);
+            padding: var(--space-16) 0 var(--space-8);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--space-12);
+            margin-bottom: var(--space-12);
+        }
+
+        .footer-heading {
+            font-size: var(--text-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-2);
+        }
+
+        .footer h3 {
+            font-family: var(--font-heading);
+            font-size: var(--text-3xl);
+            margin-bottom: var(--space-4);
+        }
+
+        .footer-text {
+            color: var(--color-stone-500);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-2);
+        }
+
+        .footer-link {
+            color: var(--color-stone-500);
+            text-decoration: none;
+            transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+            background: none;
+            border: none;
+            padding: 0;
+            font-family: var(--font-body);
+            font-size: var(--text-base);
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .footer-link:hover {
+            color: var(--color-amber-500);
+        }
+
+        .footer-contact {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-3);
+        }
+
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-2);
+        }
+
+        .contact-icon {
+            font-size: var(--text-lg);
+            color: var(--color-amber-500);
+            flex-shrink: 0;
+        }
+
+        .contact-text {
+            color: var(--color-stone-500);
+            font-size: var(--text-sm);
+        }
+
+        .footer-bottom {
+            padding-top: var(--space-8);
+            border-top: 1px solid var(--color-stone-800);
+            text-align: center;
+        }
+
+        .footer-copyright {
+            color: var(--color-stone-500);
+            font-size: var(--text-sm);
+            margin: 0;
+        }
+
+        /* Cart Button - EXACT */
+        .cart-btn {
+            position: fixed;
+            bottom: var(--space-6);
+            right: var(--space-6);
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: var(--color-amber-700);
+            color: var(--color-white);
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            z-index: var(--z-cart);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cart-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .cart-btn:active {
+            transform: scale(0.95);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--color-green-600);
+            color: var(--color-white);
+            min-width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-xs);
+            font-weight: 700;
+        }
+
+        .cart-badge.show {
+            display: flex;
+        }
+
+        /* Cart Drawer - EXACT */
+        .cart-drawer {
+            position: fixed;
+            top: 0;
+            right: -500px;
+            width: 100%;
+            max-width: 500px;
+            height: 100vh;
+            background-color: var(--color-white);
+            box-shadow: var(--shadow-xl);
+            z-index: calc(var(--z-cart) + 2);
+            display: flex;
+            flex-direction: column;
+            transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cart-drawer.open {
+            right: 0;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--space-6);
+            border-bottom: 1px solid var(--color-stone-200);
+            position: relative;
+        }
+
+        .cart-title {
+            font-family: var(--font-heading);
+            font-size: var(--text-3xl);
+            margin-bottom: var(--space-2);
+        }
+
+        .cart-subtitle {
+            color: var(--color-stone-500);
+            margin: 0;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: var(--space-6);
+            right: var(--space-6);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: none;
+            border: none;
+            font-size: var(--text-2xl);
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-btn:hover {
+            background-color: var(--color-stone-100);
+        }
+
+        .cart-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: var(--space-6);
+        }
+
+        .cart-body::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .cart-body::-webkit-scrollbar-thumb {
+            background-color: var(--color-stone-300);
+            border-radius: var(--radius-full);
+        }
+
+        .cart-empty {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: var(--color-stone-500);
+        }
+
+        .cart-empty-icon {
+            font-size: 64px;
+            margin-bottom: var(--space-4);
+        }
+
+        .cart-items {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-4);
+        }
+
+        .cart-item {
+            background-color: var(--color-stone-50);
+            padding: var(--space-4);
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--color-stone-200);
+        }
+
+        .cart-item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: var(--space-3);
+        }
+
+        .cart-item-name {
+            font-weight: 600;
+            font-size: var(--text-base);
+            color: var(--color-stone-900);
+        }
+
+        .cart-item-price {
+            color: var(--color-amber-700);
+            font-weight: 700;
+        }
+
+        .cart-item-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .qty-controls {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+            background-color: var(--color-white);
+            padding: var(--space-1);
+            border-radius: var(--radius-full);
+            border: 1px solid var(--color-stone-200);
+        }
+
+        .qty-btn {
+            width: 32px;
+            height: 32px;
+            border: none;
+            background-color: transparent;
+            border-radius: 50%;
+            font-size: var(--text-lg);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .qty-btn:hover {
+            background-color: var(--color-stone-100);
+        }
+
+        .qty-btn:active {
+            transform: scale(0.9);
+        }
+
+        .qty-number {
+            min-width: 32px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .remove-btn {
+            background: none;
+            border: none;
+            color: var(--color-red-600);
+            cursor: pointer;
+            font-size: var(--text-sm);
+            padding: var(--space-1);
+            transition: color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .remove-btn:hover {
+            color: #B91C1C;
+        }
+
+        .cart-footer {
+            padding: var(--space-6);
+            border-top: 1px solid var(--color-stone-200);
+        }
+
+        .cart-total-box {
+            display: flex;
+            justify-content: space-between;
+            padding: var(--space-4);
+            background-color: var(--color-amber-100);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--space-4);
+        }
+
+        .cart-total-label {
+            font-weight: 600;
+            font-size: var(--text-lg);
+        }
+
+        .cart-total-amount {
+            font-size: var(--text-2xl);
+            font-weight: 700;
+            color: var(--color-amber-700);
+        }
+
+        /* Modal - EXACT */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: var(--z-modal);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-6);
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-content {
+            background-color: var(--color-white);
+            border-radius: var(--radius-3xl);
+            padding: 32px;
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            box-shadow: var(--shadow-xl);
+            animation: scaleIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .modal-content::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb {
+            background-color: var(--color-stone-300);
+            border-radius: var(--radius-full);
+        }
+
+        .modal-content .close-btn {
+            position: absolute;
+            top: var(--space-4);
+            right: var(--space-4);
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: var(--space-8);
+        }
+
+        .modal-title {
+            font-family: var(--font-heading);
+            font-size: var(--text-3xl);
+            margin-bottom: var(--space-2);
+        }
+
+        .modal-subtitle {
+            color: var(--color-stone-500);
+        }
+
+        .form-group {
+            margin-bottom: var(--space-6);
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: var(--space-2);
+            font-weight: 600;
+            font-size: var(--text-sm);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: var(--space-3) var(--space-4);
+            border: 1px solid var(--color-stone-200);
+            border-radius: var(--radius-xl);
+            font-size: var(--text-base);
+            font-family: var(--font-body);
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--color-amber-700);
+            box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-4);
+        }
+
+        .radio-group {
+            display: flex;
+            gap: var(--space-6);
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            gap: var(--space-2);
+            cursor: pointer;
+        }
+
+        .radio-label input {
+            cursor: pointer;
+        }
+
+        .order-option {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: var(--space-4);
+            padding: var(--space-6);
+            border: 2px solid var(--color-stone-200);
+            border-radius: var(--radius-2xl);
+            background: none;
+            cursor: pointer;
+            margin-bottom: var(--space-3);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .order-option:hover {
+            border-color: var(--color-amber-700);
+            transform: scale(1.02);
+        }
+
+        .order-option:active {
+            transform: scale(0.98);
+        }
+
+        .option-icon {
+            font-size: 40px;
+            flex-shrink: 0;
+        }
+
+        .option-content {
+            flex: 1;
+            text-align: left;
+        }
+
+        .option-title {
+            font-size: var(--text-lg);
+            font-weight: 600;
+            margin-bottom: var(--space-1);
+        }
+
+        .option-description {
+            font-size: var(--text-sm);
+            color: var(--color-stone-500);
+            margin: 0;
+        }
+
+        .option-badge {
+            display: inline-block;
+            font-size: var(--text-xs);
+            color: var(--color-amber-700);
+            margin-top: var(--space-1);
+        }
+
+        .option-arrow {
+            font-size: var(--text-2xl);
+            color: var(--color-stone-300);
+        }
+
+        .order-summary {
+            padding: var(--space-4);
+            background-color: var(--color-stone-100);
+            border-radius: var(--radius-xl);
+        }
+
+        .summary-label {
+            font-size: var(--text-sm);
+            color: var(--color-stone-600);
+            margin-bottom: var(--space-2);
+        }
+
+        .summary-items {
+            font-weight: 600;
+            margin-bottom: var(--space-2);
+        }
+
+        .summary-total {
+            font-size: var(--text-2xl);
+            font-weight: 700;
+            color: var(--color-amber-700);
+            margin: var(--space-2) 0 0;
+        }
+
+        .checkout-actions {
+            display: flex;
+            gap: var(--space-3);
+        }
+
+        .btn-whatsapp {
+            flex: 1;
+            background-color: var(--color-green-600);
+            color: var(--color-white);
+            padding: var(--space-4) var(--space-6);
+            border: none;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--color-green-700);
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: var(--text-xs);
+            color: var(--color-stone-500);
+            margin-top: var(--space-4);
+        }
+
+        .modal-footer {
+            padding-top: var(--space-6);
+            border-top: 1px solid var(--color-stone-200);
+            text-align: center;
+        }
+
+        .footer-text {
+            font-size: var(--text-sm);
+            color: var(--color-stone-500);
+        }
+
+        .footer-link {
+            color: var(--color-amber-700);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Overlay - EXACT */
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: calc(var(--z-cart) + 1);
+            display: none;
+        }
+
+        .overlay.open {
+            display: block;
+        }
+
+        /* Toast - EXACT */
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: var(--space-6);
+            background-color: var(--color-green-600);
+            color: var(--color-white);
+            padding: var(--space-4) var(--space-6);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            z-index: var(--z-toast);
+            font-weight: 600;
+            animation: slideInRight 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .toast-exit {
+            animation: slideOutRight 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+
+        @keyframes slideOutRight {
+            to {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+        }
+
+        /* Scroll to Top Button - EXACT */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 100px;
+            right: var(--space-6);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: var(--color-stone-900);
+            color: var(--color-white);
+            border: none;
+            font-size: var(--text-2xl);
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            z-index: 40;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .scroll-top-btn.show {
+            display: flex;
+        }
+
+        .scroll-top-btn:hover {
+            background-color: var(--color-amber-700);
+            transform: translateY(-4px);
+        }
+
+        .scroll-top-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Utility Classes - EXACT */
+        .text-center {
+            text-align: center;
+        }
+
+        .full-width {
+            width: 100%;
+        }
+
+        /* Responsive - EXACT BREAKPOINTS */
+        @media (max-width: 1024px) {
+            .about-grid,
+            .gallery-grid,
+            .location-grid {
+                grid-template-columns: 1fr;
+                gap: var(--space-12);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .container {
+                padding: 0 var(--space-4);
+            }
+
+            .section {
+                padding: var(--space-16) 0;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 120px 0 var(--space-12);
+            }
+
+            .hero-content {
+                padding: var(--space-8) 0;
+            }
+
+            .hero-logo {
+                height: 72px;
+            }
+
+            .hero-tagline {
+                font-size: var(--text-base);
+            }
+
+            .hero-buttons {
+                gap: var(--space-3);
+            }
+
+            .hero-buttons button,
+            .hero-buttons a {
+                padding: var(--space-3) var(--space-6);
+                font-size: var(--text-base);
+            }
+
+            .hero-info {
+                grid-template-columns: 1fr;
+                gap: var(--space-4);
+            }
+
+            .info-title {
+                font-size: var(--text-sm);
+            }
+
+            .info-subtitle {
+                font-size: var(--text-xs);
+            }
+
+            .section-title {
+                font-size: var(--text-4xl);
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: var(--space-4);
+            }
+
+            .about-image img,
+            .gallery-image-wrapper,
+            .location-image img {
+                height: 400px;
+            }
+
+            .menu-tabs {
+                justify-content: flex-start;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-card-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .menu-card-actions {
+                width: 100%;
+                justify-content: space-between;
+            }
+
+            .service-options-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: var(--space-8);
+            }
+
+            .cart-drawer {
+                max-width: 100%;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-actions {
+                flex-direction: column;
+            }
+
+            .toast {
+                left: var(--space-4);
+                right: var(--space-4);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .cart-btn {
+                width: 56px;
+                height: 56px;
+                bottom: var(--space-4);
+                right: var(--space-4);
+            }
+
+            .scroll-top-btn {
+                width: 44px;
+                height: 44px;
+                bottom: 84px;
+                right: var(--space-4);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loading-screen" id="loadingScreen">
+    <div class="spinner"></div>
+    <p style="margin-top: 20px; color: var(--color-stone-500);">Loading Aaina...</p>
+</div>
+
+<!-- Main App -->
+<div id="app" style="display: none;">
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-logo" onclick="scrollToTop()">
+                <div class="logo-container">
+                    <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-logo.jpeg" alt="Aaina Logo">
+                </div>
+            </div>
+
+            <div class="navbar-links">
+                <button onclick="scrollToSection('about')">About</button>
+                <button onclick="scrollToSection('gallery')">Gallery</button>
+                <button onclick="scrollToSection('menu')">Menu</button>
+                <button onclick="scrollToSection('location')">Location</button>
+                <button class="btn-primary" onclick="openReserveModal()">Reserve Table</button>
+                <a href="tel:08884488772" class="btn-secondary">📞 Call</a>
+            </div>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button onclick="scrollToSection('about'); toggleMobileMenu()">About</button>
+            <button onclick="scrollToSection('gallery'); toggleMobileMenu()">Gallery</button>
+            <button onclick="scrollToSection('menu'); toggleMobileMenu()">Menu</button>
+            <button onclick="scrollToSection('location'); toggleMobileMenu()">Location</button>
+            <button class="btn-primary" style="width: 100%; margin-top: var(--space-2);" onclick="openReserveModal(); toggleMobileMenu()">Reserve Table</button>
+            <button class="btn-secondary" style="width: 100%;" onclick="openOrderModal(); toggleMobileMenu()">Order Online</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background" style="background-image: url('https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-Restaurant-image-inview.webp')">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-rating">
+                <span class="star">⭐</span>
+                <span class="rating-text">4.7 Rating</span>
+                <span class="reviews">• 764 Reviews</span>
+            </div>
+
+            <div class="logo-frame">
+                <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-logo.jpeg" alt="Aaina Restaurant Logo" class="hero-logo">
+            </div>
+
+            <p class="hero-tagline">
+                Experience the finest blend of Pan-Asian, Italian, and authentic South Indian cuisine in the heart of Mysuru
+            </p>
+
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="openReserveModal()">Reserve Table</button>
+                <button class="btn-outline" onclick="openOrderModal()">Order Online</button>
+                <button class="btn-outline" onclick="scrollToSection('menu')">View Menu</button>
+                <a href="tel:08884488772" class="btn-outline">📞 Call Now</a>
+            </div>
+
+            <div class="hero-info">
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <div>
+                        <p class="info-title">Ground Floor, Bimba Hotels Building</p>
+                        <p class="info-subtitle">Vijay Nagar 2nd Stage, Mysuru</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">🕐</span>
+                    <div>
+                        <p class="info-title">Open Daily</p>
+                        <p class="info-subtitle">Closes at 11:30 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" style="background: var(--color-white);">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-Restaurant-image-outview.webp" alt="Aaina Restaurant Exterior">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Where Tradition Meets Innovation</h2>
+                    <p class="about-description">
+                        At Aaina, we bring together the best of Pan-Asian delicacies, authentic South Indian flavors,
+                        and contemporary Italian cuisine. Our chefs carefully craft each dish to deliver an unforgettable
+                        dining experience that celebrates both tradition and innovation.
+                    </p>
+                    <p class="about-description">
+                        From handmade dumplings to wood-fired pizzas and aromatic biryanis, every plate tells a story
+                        of culinary excellence. We pride ourselves on using fresh, locally-sourced ingredients and
+                        time-honored cooking techniques.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-item" style="animation-delay: 0s">
+                            <div class="feature-icon">🏆</div>
+                            <h3 class="feature-title">Premium Quality</h3>
+                            <p class="feature-description">Crafted with the finest ingredients and authentic recipes</p>
+                        </div>
+                        <div class="feature-item" style="animation-delay: 0.1s">
+                            <div class="feature-icon">👥</div>
+                            <h3 class="feature-title">764+ Happy Diners</h3>
+                            <p class="feature-description">Join our community of satisfied customers</p>
+                        </div>
+                        <div class="feature-item" style="animation-delay: 0.2s">
+                            <div class="feature-icon">⚡</div>
+                            <h3 class="feature-title">Quick Service</h3>
+                            <p class="feature-description">Fast, efficient, and friendly service every time</p>
+                        </div>
+                        <div class="feature-item" style="animation-delay: 0.3s">
+                            <div class="feature-icon">❤️</div>
+                            <h3 class="feature-title">Made with Love</h3>
+                            <p class="feature-description">Every dish is prepared with passion and care</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section" style="background: var(--color-stone-50); padding: var(--space-16) 0;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2 class="section-title">Step Inside Aaina</h2>
+                <p class="section-subtitle">Experience our beautifully crafted dining spaces designed for comfort and elegance</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-inner1.webp" alt="Aaina Restaurant Interior 1">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-item-title">Elegant Dining Space</h3>
+                            <p class="gallery-item-description">Contemporary ambiance with warm lighting</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-inner.webp" alt="Aaina Restaurant Interior 2">
+                        <div class="gallery-overlay"></div>
+                        <div class="gallery-content">
+                            <h3 class="gallery-item-title">Cozy Interior</h3>
+                            <p class="gallery-item-description">Perfect setting for memorable dining</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section" style="background: var(--color-stone-50);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Explore our diverse selection of dishes crafted with passion and premium ingredients</p>
+            </div>
+
+            <div class="menu-tabs-wrapper">
+                <div class="menu-tabs" id="menuTabs"></div>
+            </div>
+
+            <div class="menu-grid" id="menuGrid"></div>
+
+            <div class="text-center" style="margin-top: var(--space-12);">
+                <p style="color: var(--color-stone-600); margin-bottom: var(--space-4);">
+                    Want to see our complete menu with descriptions?
+                </p>
+                <a href="https://aaina.cafe" target="_blank" rel="noopener noreferrer" class="btn-outline" style="border-color: var(--color-stone-900); color: var(--color-stone-900);">
+                    View Full Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section" style="background: var(--color-stone-50);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="section-subtitle">Experience Aaina in person at our Mysuru location</p>
+            </div>
+            <div class="location-grid">
+                <div>
+                    <div class="location-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h3>Address</h3>
+                            <p>
+                                Ground Floor, Bimba Hotels Building<br>
+                                Sri Raghavendra Complex, 222/3A<br>
+                                Manchegowdana Koppalu<br>
+                                Vijay Nagar 2nd Stage, Vijayanagar<br>
+                                Mysuru, Karnataka 570017
+                            </p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Open Daily<br><strong style="color: var(--color-stone-900); font-weight: 600;">Closes at 11:30 PM</strong></p>
+                        </div>
+                    </div>
+                    <div class="location-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h3>Contact</h3>
+                            <p><a href="tel:08884488772">088844 88772</a></p>
+                        </div>
+                    </div>
+                    <button class="btn-primary" style="margin-top: var(--space-6);" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Aaina+Restaurant+Vijay+Nagar+Mysuru', '_blank')">
+                        🧭 Get Directions
+                    </button>
+                </div>
+                <div class="location-image">
+                    <img src="https://raw.githubusercontent.com/chiranjitchakma/Aaina-Restaurant/main/aaina-Restaurant-image-inview.webp" alt="Aaina Restaurant Location">
+                </div>
+            </div>
+
+            <div class="service-options">
+                <h3 style="font-size: var(--text-xl); font-weight: 600; margin-bottom: var(--space-4);">Service Options</h3>
+                <div class="service-options-grid">
+                    <div class="service-option-item">
+                        <div class="service-option-dot"></div>
+                        <span class="service-option-text">Outdoor Seating</span>
+                    </div>
+                    <div class="service-option-item">
+                        <div class="service-option-dot"></div>
+                        <span class="service-option-text">Vegetarian Options</span>
+                    </div>
+                    <div class="service-option-item">
+                        <div class="service-option-dot"></div>
+                        <span class="service-option-text">High Chairs</span>
+                    </div>
+                    <div class="service-option-item">
+                        <div class="service-option-dot"></div>
+                        <span class="service-option-text">Takeaway</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Aaina</h3>
+                    <p class="footer-text" style="line-height: 1.6;">
+                        Experience the finest blend of Pan-Asian, Italian, and South Indian cuisine in Mysuru.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><button class="footer-link" onclick="openOrderModal()">Order Online</button></li>
+                        <li><button class="footer-link" onclick="openReserveModal()">Reserve Table</button></li>
+                        <li><a href="https://aaina.cafe" target="_blank" rel="noopener noreferrer" class="footer-link">Full Menu</a></li>
+                        <li><a href="tel:08884488772" class="footer-link">Call Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:08884488772" style="color: var(--color-stone-500);">088844 88772</a>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Vijay Nagar 2nd Stage, Mysuru</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">🕐</span>
+                            <span style="color: var(--color-stone-500); font-size: var(--text-sm);">Open Daily • Closes 11:30 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Order Platforms</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.zomato.com/mysore/aaina-vijay-nagar-2nd-stage/order" target="_blank" rel="noopener noreferrer" class="footer-link">Zomato</a></li>
+                        <li><span style="color: var(--color-stone-700); font-size: var(--text-sm);">Swiggy (Coming Soon)</span></li>
+                        <li><a href="https://wa.me/08884488772" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp Order</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025 Aaina Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Button -->
+    <button class="cart-btn" id="cartBtn" onclick="toggleCart()">
+        🛒
+        <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="scrollToTop()">
+        ↑
+    </button>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <div>
+                <h2 class="cart-title" id="cartTitle">Your Cart</h2>
+                <p class="cart-subtitle" id="cartSubtitle">0 items</p>
+            </div>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty">
+                <div class="cart-empty-icon">🛒</div>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total-box">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-amount" id="cartTotal">₹0.00</span>
+            </div>
+            <button class="btn-primary full-width" onclick="showCheckout()">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeCheckout()">✕</button>
+            <div class="modal-header">
+                <h2 class="modal-title">Checkout</h2>
+                <p class="modal-subtitle">Complete your order details</p>
+            </div>
+            <div class="modal-body">
+                <form id="checkoutForm" onsubmit="submitOrder(event)">
+                    <div class="form-group">
+                        <label class="form-label">Full Name *</label>
+                        <input type="text" class="form-input" id="customerName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number *</label>
+                        <input type="tel" class="form-input" id="customerPhone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Order Type *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="orderType" value="Delivery" checked onchange="toggleAddressField()">
+                                <span>Delivery</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="orderType" value="Pickup" onchange="toggleAddressField()">
+                                <span>Pickup</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group" id="addressGroup">
+                        <label class="form-label">Delivery Address *</label>
+                        <input type="text" class="form-input" id="customerAddress" placeholder="Enter your delivery address">
+                    </div>
+                    <div class="order-summary" style="margin-bottom: var(--space-6);">
+                        <p class="summary-label">Order Summary:</p>
+                        <p class="summary-items" id="checkoutItems">0 items</p>
+                        <p class="summary-total" id="checkoutTotal">₹0.00</p>
+                    </div>
+                    <div class="checkout-actions">
+                        <button type="button" class="btn-secondary" style="flex: 1;" onclick="closeCheckout()">Back</button>
+                        <button type="submit" class="btn-whatsapp">
+                            <span>📱</span>
+                            Order via WhatsApp
+                        </button>
+                    </div>
+                    <p class="form-note">Payment: Cash on Delivery/Pickup</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Options Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeOrderModal()">✕</button>
+            <div class="modal-header">
+                <h2 class="modal-title">Order Online</h2>
+                <p class="modal-subtitle">Choose your preferred ordering platform</p>
+            </div>
+            <div class="modal-body">
+                <button class="order-option" onclick="window.open('https://www.zomato.com/mysore/aaina-vijay-nagar-2nd-stage/order', '_blank')">
+                    <span class="option-icon">🍽️</span>
+                    <div class="option-content">
+                        <h3 class="option-title">Zomato</h3>
+                        <p class="option-description">Order food delivery from Aaina</p>
+                    </div>
+                    <span class="option-arrow">→</span>
+                </button>
+
+                <button class="order-option" onclick="alert('Swiggy ordering coming soon! Please use Zomato or WhatsApp for now.')">
+                    <span class="option-icon">🛵</span>
+                    <div class="option-content">
+                        <h3 class="option-title">Swiggy</h3>
+                        <p class="option-description">Get food delivered fast</p>
+                        <span class="option-badge">Coming Soon</span>
+                    </div>
+                    <span class="option-arrow">→</span>
+                </button>
+
+                <button class="order-option" onclick="toggleCart(); closeOrderModal()">
+                    <span class="option-icon">💬</span>
+                    <div class="option-content">
+                        <h3 class="option-title">WhatsApp</h3>
+                        <p class="option-description">Direct order via WhatsApp</p>
+                    </div>
+                    <span class="option-arrow">→</span>
+                </button>
+            </div>
+            <div class="modal-footer">
+                <p class="footer-text">
+                    For assistance, call us at
+                    <a href="tel:08884488772" class="footer-link">088844 88772</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reserve Table Modal -->
+    <div class="modal" id="reserveModal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeReserveModal()">✕</button>
+            <div class="modal-header">
+                <h2 class="modal-title">Reserve a Table</h2>
+                <p class="modal-subtitle">Book your table at Aaina Restaurant</p>
+            </div>
+            <div class="modal-body">
+                <form id="reserveForm" onsubmit="submitReservation(event)">
+                    <div class="form-group">
+                        <label class="form-label">Full Name *</label>
+                        <input type="text" class="form-input" id="reserveName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number *</label>
+                        <input type="tel" class="form-input" id="reservePhone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Date *</label>
+                            <input type="date" class="form-input" id="reserveDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Time *</label>
+                            <input type="time" class="form-input" id="reserveTime" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Number of Guests</label>
+                        <input type="number" class="form-input" id="reserveGuests" value="2" min="1" max="20">
+                    </div>
+                    <button type="submit" class="btn-primary full-width">
+                        <span>📱</span>
+                        Confirm via WhatsApp
+                    </button>
+                    <p class="form-note">Your reservation will be confirmed via WhatsApp</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="closeAll()"></div>
+</div>
+
+<script>
+    // ==========================================
+    // COMPLETE JAVASCRIPT - EXACT SAME LOGIC
+    // ==========================================
+
+    // MENU DATA - EXACT SAME 100+ Items
+    const MENU_DATA = {"Salads & Sushi":[{name:"Greek Beetroot Hummus Salad",price:"249.00",category:"Salad"},{name:"Crispy Asparagus Nigiri",price:"199.00",category:"Sushi Nigiri"},{name:"Tamago Chilli Nigiri",price:"199.00",category:"Sushi Nigiri"},{name:"Tuna Jiang Suan Nigiri",price:"249.00",category:"Sushi Nigiri"},{name:"Salmon Spicy Nigiri",price:"249.00",category:"Sushi Nigiri"}],"Maki Rolls":[{name:"Crunchy Enoki Maki Roll",price:"249.00"},{name:"Cucumber Avocado Maki Roll",price:"249.00"},{name:"Philadelphia Cheese Maki Roll",price:"299.00"},{name:"Crunchy Tuna Maki Roll",price:"299.00"},{name:"California Salmon Maki Roll",price:"299.00"},{name:"Rainbow Maki Roll",price:"349.00"}],"Dumplings":[{name:"Fresh Spinach & Garlic Dumpling",price:"249.00"},{name:"Truffle Edamame Dumpling",price:"249.00"},{name:"Chicken Sui Maio",price:"249.00"},{name:"Chicken Gyoza",price:"249.00"},{name:"Prawn Hargowo",price:"299.00"},{name:"Banana Wrap Steamed Fish",price:"299.00"},{name:"Prawn Butternut Squash Dumpling",price:"299.00"}],"Bao & Korean":[{name:"Enoki Truffle Mushroom Bao",price:"249.00"},{name:"BBQ Paneer Bao",price:"249.00"},{name:"Korean Fried Chicken",price:"269.00"},{name:"BBQ Chicken Bao",price:"269.00"}],"Soups":[{name:"Hot & Sour Soup",price:"199.00"},{name:"Manchow Soup",price:"199.00"},{name:"Mulligatawny Soup",price:"219.00"},{name:"Drumstick Leaf Dal Soup",price:"219.00"},{name:"Tom Yum Prawn Soup",price:"239.00"},{name:"Cream of Broccoli Soup",price:"199.00"}],"Main Course":[{name:"Divine Stir Fry Vegetable",price:"249.00"},{name:"Mapo Tofu",price:"299.00"},{name:"Sun Dried Chilli Cashew Nut Vegetable",price:"249.00"},{name:"Shredded Chicken in Chilli Oil",price:"299.00"},{name:"Black Bean Sauce (with choice of protein)",price:"449.00"},{name:"Szechuan Sauce (with choice of protein)",price:"449.00"},{name:"Shanghai Steamed Fish",price:"449.00"},{name:"Thai Yellow Curry with Jasmine Rice",price:"399.00"},{name:"Thai Green Curry with Jasmine Rice",price:"399.00"}],"South Indian & Biryani":[{name:"Avarekalu Saaru",price:"299.00"},{name:"Zafrani Biryani",price:"449.00"},{name:"Tawa Paratha",price:"149.00"},{name:"Neer Dosa",price:"149.00"},{name:"Ghee Rice",price:"199.00"},{name:"Curd Rice",price:"199.00"},{name:"Mysore Rajamudi Rice",price:"199.00"},{name:"Village Desi Chicken Curry",price:"349.00"},{name:"Mangalore Seer Fish Curry",price:"349.00"}],"Wood Fired Pizza":[{name:"Italian Margarita Pizza",price:"349.00"},{name:"Mysore Green House Pizza",price:"399.00"},{name:"Quattro Stagioni Pizza",price:"449.00"},{name:"Sriracha Paneer Pizza",price:"449.00"},{name:"Jhangari Chicken Pizza",price:"499.00"},{name:"Chicken Pepperoni Pizza",price:"499.00"}],"Pasta":[{name:"Alfredo Penne Pasta",price:"449.00"},{name:"Arrabbiata Penne Pasta",price:"449.00"},{name:"Pink Penne Pasta",price:"249.00"},{name:"Pesto Penne Pasta",price:"449.00"},{name:"Spaghetti Aglio E Olio",price:"449.00"}],"Rice & Noodles":[{name:"Classic Chinese Fried Rice",price:"349.00"},{name:"1980 Style Chilli Garlic Fried Rice",price:"349.00"},{name:"Hakka Noodles",price:"349.00"},{name:"1980 Style Chilli Garlic Noodles",price:"349.00"},{name:"Garlic Coriander Sticky Rice",price:"299.00"}],"Burgers":[{name:"Bollywood Cottage Cheese Burger",price:"349.00"},{name:"Thai Red Curry Chicken Burger",price:"419.00"},{name:"Nashville Fried Fish Burger",price:"449.00"}],"Coffee & Tea":[{name:"Cappuccino",price:"119.00"},{name:"Mocha",price:"129.00"},{name:"Latte",price:"119.00"},{name:"Americano",price:"99.00"},{name:"Espresso",price:"99.00"},{name:"Cold Brew",price:"129.00"},{name:"Iced Americano",price:"119.00"},{name:"Iced Mocha Coffee",price:"139.00"},{name:"Green Tea",price:"99.00"},{name:"Masala Chai",price:"59.00"}],"Mocktails & Beverages":[{name:"Spicy Cinderella",price:"149.00"},{name:"Orange Mojito",price:"149.00"},{name:"Guava Mary",price:"149.00"},{name:"Melon & Basil Mojito",price:"159.00"},{name:"Red One",price:"149.00"},{name:"Banana Shake",price:"129.00"},{name:"Watermelon Juice",price:"99.00"},{name:"Pineapple Juice",price:"99.00"},{name:"Orange Juice",price:"99.00"},{name:"Soda",price:"99.00"},{name:"Sprite",price:"99.00"},{name:"Coke",price:"99.00"}],"Desserts & Bakery":[{name:"Peanut Butter Blondie",price:"749.00"},{name:"Orange Almond Cake",price:"249.00"},{name:"Chocolate Caramel Tart",price:"249.00"},{name:"Moist Hazelnut Nutella Cake",price:"899.00"},{name:"Red Velvet Cake",price:"749.00"},{name:"Moelleux Au Chocolate",price:"249.00"},{name:"Exotic Mascarpone Tart",price:"249.00"},{name:"Layer Chocolate Truffle Cake",price:"799.00"},{name:"Pistachio Rose Financier",price:"249.00"},{name:"Chocolate Passionfruit Brownie",price:"249.00"},{name:"Cheesecake",price:"249.00"},{name:"English Carrot Cake Cream Cheese Frosting",price:"749.00"},{name:"Matcha Mascarpone Cake",price:"899.00"},{name:"Croissant",price:"99.00"},{name:"Honey Cinnamon Roll",price:"129.00"},{name:"Paneer Tikka Puff",price:"99.00"}]};
+
+    let cart=[];let activeCategory=0;function loadCart(){const saved=localStorage.getItem('aaina_cart');cart=saved?JSON.parse(saved):[];updateCartUI()}function saveCart(){localStorage.setItem('aaina_cart',JSON.stringify(cart));updateCartUI()}function addToCart(item){const existing=cart.find(i=>i.name===item.name);if(existing){existing.quantity++}else{cart.push({...item,quantity:1})}saveCart();showToast(item.name+' added to cart!')}function updateQuantity(itemName,change){const item=cart.find(i=>i.name===itemName);if(item){item.quantity+=change;if(item.quantity<=0){removeFromCart(itemName)}else{saveCart()}}}function removeFromCart(itemName){cart=cart.filter(i=>i.name!==itemName);saveCart()}function getCartTotal(){return cart.reduce((sum,item)=>sum+(parseFloat(item.price)*item.quantity),0)}function getCartCount(){return cart.reduce((sum,item)=>sum+item.quantity,0)}function clearCart(){cart=[];localStorage.removeItem('aaina_cart');updateCartUI()}function updateCartUI(){const count=getCartCount();const total=getCartTotal();const badge=document.getElementById('cartBadge');const cartBody=document.getElementById('cartBody');const cartFooter=document.getElementById('cartFooter');const cartTotal=document.getElementById('cartTotal');const cartSubtitle=document.getElementById('cartSubtitle');if(count>0){badge.textContent=count;badge.classList.add('show')}else{badge.classList.remove('show')}cartSubtitle.textContent=count+' item'+(count!==1?'s':'');if(cart.length===0){cartBody.innerHTML='<div class="cart-empty"><div class="cart-empty-icon">🛒</div><p>Your cart is empty</p></div>';cartFooter.style.display='none'}else{cartBody.innerHTML='<div class="cart-items">'+cart.map(item=>`<div class="cart-item"><div class="cart-item-header"><span class="cart-item-name">${item.name}</span><span class="cart-item-price">₹${item.price}</span></div><div class="cart-item-controls"><div class="qty-controls"><button class="qty-btn" onclick="updateQuantity('${item.name.replace(/'/g,"\\'")}', -1)">−</button><span class="qty-number">${item.quantity}</span><button class="qty-btn" onclick="updateQuantity('${item.name.replace(/'/g,"\\'")}', 1)">+</button></div><button class="remove-btn" onclick="removeFromCart('${item.name.replace(/'/g,"\\'")}')">🗑️ Remove</button></div></div>`).join('')+'</div>';cartFooter.style.display='block';cartTotal.textContent='₹'+total.toFixed(2)}}function renderMenu(){const categories=Object.keys(MENU_DATA);const menuTabs=document.getElementById('menuTabs');const menuGrid=document.getElementById('menuGrid');menuTabs.innerHTML=categories.map((category,index)=>`<button class="menu-tab ${index===activeCategory?'active':''}" onclick="switchCategory(${index})">${category}</button>`).join('');const categoryName=categories[activeCategory];const items=MENU_DATA[categoryName];menuGrid.innerHTML=items.map((item,index)=>`<div class="menu-card" style="animation-delay: ${index*0.05}s"><div class="menu-card-content"><div class="menu-item-info"><h3 class="menu-item-name">${item.name}</h3>${item.category?`<p class="menu-item-category">${item.category}</p>`:''}</div><div class="menu-card-actions"><p class="menu-item-price">₹${item.price}</p><button class="add-to-cart-btn" onclick='addToCartFromMenu(${JSON.stringify(item).replace(/'/g,"&apos;")})'>+ Add</button></div></div></div>`).join('')}function switchCategory(index){activeCategory=index;renderMenu()}function addToCartFromMenu(item){addToCart(item)}function toggleCart(){const drawer=document.getElementById('cartDrawer');const overlay=document.getElementById('overlay');drawer.classList.toggle('open');overlay.classList.toggle('open');if(drawer.classList.contains('open')){document.getElementById('cartTitle').textContent='Your Cart';document.getElementById('checkoutForm').reset()}}function showCheckout(){if(cart.length===0){alert('Your cart is empty!');return}toggleCart();document.getElementById('checkoutModal').classList.add('open');document.getElementById('overlay').classList.add('open');document.getElementById('checkoutItems').textContent=getCartCount()+' items';document.getElementById('checkoutTotal').textContent='₹'+getCartTotal().toFixed(2)}function closeCheckout(){document.getElementById('checkoutModal').classList.remove('open');document.getElementById('overlay').classList.remove('open')}function openOrderModal(){document.getElementById('orderModal').classList.add('open');document.getElementById('overlay').classList.add('open')}function closeOrderModal(){document.getElementById('orderModal').classList.remove('open');document.getElementById('overlay').classList.remove('open')}function openReserveModal(){document.getElementById('reserveModal').classList.add('open');document.getElementById('overlay').classList.add('open')}function closeReserveModal(){document.getElementById('reserveModal').classList.remove('open');document.getElementById('overlay').classList.remove('open')}function closeAll(){document.querySelectorAll('.modal, .cart-drawer, .overlay').forEach(el=>{el.classList.remove('open')});const mobileMenu=document.getElementById('mobileMenu');if(mobileMenu)mobileMenu.classList.remove('open')}function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('open')}function toggleAddressField(){const orderType=document.querySelector('input[name="orderType"]:checked').value;const addressGroup=document.getElementById('addressGroup');const addressInput=document.getElementById('customerAddress');if(orderType==='Delivery'){addressGroup.style.display='block';addressInput.required=true}else{addressGroup.style.display='none';addressInput.required=false}}function submitOrder(e){e.preventDefault();if(cart.length===0){alert('Your cart is empty!');return}const name=document.getElementById('customerName').value;const phone=document.getElementById('customerPhone').value;const orderType=document.querySelector('input[name="orderType"]:checked').value;const address=document.getElementById('customerAddress').value;if(!name||!phone){alert('Please fill in all required fields');return}if(orderType==='Delivery'&&!address){alert('Please provide delivery address');return}let message=`Hello Aaina Restaurant!\n\n*Order Details*\n`;message+=`Name: ${name}\n`;message+=`Phone: ${phone}\n`;message+=`Order Type: ${orderType}\n`;if(orderType==='Delivery'){message+=`Delivery Address: ${address}\n`}message+=`\n*Items:*\n`;cart.forEach((item,i)=>{const itemTotal=parseFloat(item.price)*item.quantity;message+=`${i+1}. ${item.name} x ${item.quantity} - ₹${itemTotal.toFixed(2)}\n`});const total=getCartTotal();message+=`\n*Total: ₹${total.toFixed(2)}*\n\n`;message+=`Payment: Cash on ${orderType}`;const whatsappUrl=`https://wa.me/08884488772?text=${encodeURIComponent(message)}`;window.open(whatsappUrl,'_blank');clearCart();closeCheckout();closeAll();showToast('Order sent to WhatsApp!')}function submitReservation(e){e.preventDefault();const name=document.getElementById('reserveName').value;const phone=document.getElementById('reservePhone').value;const date=document.getElementById('reserveDate').value;const time=document.getElementById('reserveTime').value;const guests=document.getElementById('reserveGuests').value;if(!name||!phone||!date||!time){alert('Please fill in all required fields');return}let message=`Hello Aaina Restaurant!\n\n*Table Reservation Request*\n\n`;message+=`Name: ${name}\n`;message+=`Phone: ${phone}\n`;message+=`Date: ${date}\n`;message+=`Time: ${time}\n`;message+=`Number of Guests: ${guests}\n\n`;message+=`Looking forward to dining with you!`;const whatsappUrl=`https://wa.me/08884488772?text=${encodeURIComponent(message)}`;window.open(whatsappUrl,'_blank');closeReserveModal();closeAll();showToast('Reservation sent to WhatsApp!')}function showToast(message){const toast=document.createElement('div');toast.className='toast';toast.textContent=message;document.body.appendChild(toast);setTimeout(()=>{toast.classList.add('toast-exit');setTimeout(()=>toast.remove(),300)},2000)}function scrollToSection(sectionId){document.getElementById(sectionId).scrollIntoView({behavior:'smooth',block:'start'})}function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}window.addEventListener('scroll',()=>{const navbar=document.getElementById('navbar');const scrollTopBtn=document.getElementById('scrollTopBtn');if(window.scrollY>100){navbar.classList.add('scrolled')}else{navbar.classList.remove('scrolled')}if(window.scrollY>500){scrollTopBtn.classList.add('show')}else{scrollTopBtn.classList.remove('show')}});document.addEventListener('DOMContentLoaded',()=>{setTimeout(()=>{document.getElementById('loadingScreen').style.display='none';document.getElementById('app').style.display='block'},1500);loadCart();renderMenu();const today=new Date().toISOString().split('T')[0];document.getElementById('reserveDate').setAttribute('min',today)});document.addEventListener('click',(e)=>{if(e.target.classList.contains('modal-content')){e.stopPropagation()}});
+</script>
+</body>
+</html>

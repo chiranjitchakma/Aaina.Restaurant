@@ -1,0 +1,44 @@
+{
+  "name": "Aaina",
+  "fullName": "Aaina Restaurant",
+  "tagline": "Experience the finest blend of Pan-Asian, Italian, and authentic South Indian cuisine in the heart of Mysuru",
+
+  "contact": {
+    "phone": "088844 88772",
+    "whatsapp": "08884488772",
+    "email": "info@aaina.cafe"
+  },
+
+  "address": {
+    "line1": "Ground Floor, Bimba Hotels Building",
+    "line2": "Sri Raghavendra Complex, 222/3A",
+    "line3": "Manchegowdana Koppalu",
+    "line4": "Vijay Nagar 2nd Stage, Vijayanagar",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "pincode": "570017"
+  },
+
+  "hours": {
+    "schedule": "Open Daily",
+    "closingTime": "11:30 PM"
+  },
+
+  "rating": {
+    "score": "4.7",
+    "totalReviews": "764"
+  },
+
+  "platforms": {
+    "zomato": "https://www.zomato.com/mysore/aaina-vijay-nagar-2nd-stage/order",
+    "swiggy": "#",
+    "website": "https://aaina.cafe"
+  },
+
+  "serviceOptions": [
+    "Outdoor Seating",
+    "Vegetarian Options",
+    "High Chairs",
+    "Takeaway"
+  ]
+}
